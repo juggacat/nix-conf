@@ -1,0 +1,266 @@
+* {
+  border: none;
+  font-family: Maple Mono NF CN;
+  font-weight: 800;
+  font-size: 14;
+  min-height: 0;
+}
+
+window#waybar {
+  background: none;
+  margin: 0px;
+  padding: 0px;
+}
+
+tooltip {
+  background: rgba(18, 18, 18, 0.76);
+  border-radius: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  color: #84A0D9;
+}
+
+#window,
+#taskbar,
+#tags,
+#clock,
+#pulseaudio,
+#bluetooth,
+#network,
+#workspaces,
+#tray,
+#custom-clipboard,
+#custom-power {
+  background: none;
+  padding: 0px 10px;
+  margin: 0px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+
+#tags {
+  border-radius: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  margin-left: 4px;
+  padding-left: 10px;
+  padding-right: 6px;
+  background: rgba(18, 18, 18, 0.76);
+
+}
+
+#workspaces button {
+  border: none;
+  transition-duration: 0.3s;
+  background: none;
+  box-shadow: inherit;
+  text-shadow: inherit;
+  color: #928374;
+  padding: 1px;
+  padding-left: 1px;
+  padding-right: 1px;
+  margin-right: 4px;
+}
+
+#workspaces button {
+  color: #928374;
+}
+
+#workspaces button.visible,
+#workspaces button.active {
+  color: #84A0D9;
+}
+
+#workspaces button.special {
+  color: #84A0D9;
+}
+
+#workspaces button:hover {
+  color: #637ABF;
+}
+
+#workspaces button.active {
+  background-color: transparent;
+  color: #D9A3CA;
+  border-radius: 7px;
+}
+
+#workspaces button.urgent {
+  background-color: #ef5e5e;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 1px;
+  padding-bottom: 0px;
+  border-radius: 7px;
+}
+
+#tray {
+  background: rgba(18, 18, 18, 0.76);
+  border-radius: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  margin-right: 4px;
+  margin-left: 4px;
+  padding-right: 8px;
+  padding-left: 9px;
+  padding-top: 2px;
+  color: #84A0D9;
+}
+
+#workspaces {
+  background: rgba(18, 18, 18, 0.76);
+  border-radius: 8px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  margin-left: 4px;
+  padding-right: 6px;
+  padding-left: 4px;
+}
+
+#window {
+  background: rgba(18, 18, 18, 0.76);
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-radius: 8px;
+  margin-left: 0px;
+  margin-right: 10px;
+  color: #84A0D9;
+}
+
+#taskbar {
+  background: rgba(18, 18, 18, 0.76);
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-radius: 8px;
+  margin-left: 4px;
+  margin-right: 10px;
+  color: #84A0D9;
+}
+
+#taskbar.empty {
+  margin-left: 0px;
+  margin-right: 0px;
+  padding-left: 10px;
+  padding-right: 0px;
+  border-radius: 0px;
+  border-color: transparent;
+  border: none;
+  background-color: transparent;
+}
+
+#taskbar button {
+  margin-right: 3px;
+}
+
+#taskbar button.minimized {
+  background-color: #3efef7;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 3px;
+  padding-right: 3px;
+  border-radius: 7px;
+}
+
+#taskbar button.urgent {
+  background-color: #ce3d0d;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 3px;
+  padding-right: 3px;
+  border-radius: 7px;
+}
+
+#taskbar button.active {
+  background-color: #84A0D9;
+  color: #282828;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 3px;
+  padding-right: 3px;
+  border-radius: 7px;
+}
+
+#clock {
+  background: rgba(18, 18, 18, 0.76);
+  color: #D9A3CA;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-right: 2px;
+  border-radius: 8px 0px 0px 8px;
+}
+
+#pulseaudio {
+  background: rgba(18, 18, 18, 0.76);
+  color: #84A0D9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-right: 0px;
+  margin-left: 0px;
+  border-radius: 8px 0px 0px 8px;
+}
+
+#bluetooth  {
+  background: rgba(18, 18, 18, 0.76);
+  color: #84A0D9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-right: 0px;
+  border-left: 0px;
+  border-radius: 0px;
+  padding-left: 17px;
+}
+
+#network {
+  background: rgba(18, 18, 18, 0.76);
+  color: #84A0D9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-radius: 0px 8px 8px 0px;
+  border-left: 0px;
+  margin-right: 4px;
+  padding-right: 17px;
+}
+
+#custom-clipboard {
+  background: rgba(18, 18, 18, 0.76);
+  color: #84A0D9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-radius: 0px 8px 8px 0px;
+  border-left: 0px;
+  margin-left: 0px;
+  margin-right: 4px;
+  padding-right: 14px;
+}
+
+#custom-power {
+  background: rgba(18, 18, 18, 0.76);
+  color: #84A0D9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #112A40;
+  border-radius: 8px 8px 8px 8px;
+  margin-left: 0px;
+  margin-right: 4px;
+  padding-right: 14px;
+}

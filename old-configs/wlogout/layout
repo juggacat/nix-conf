@@ -1,0 +1,20 @@
+{
+    "label" : "logout",
+    "action" : "mmsg -q",
+    "text" : " Logout  ",
+    "keybind" : "m"
+}
+
+{
+    "label" : "shutdown",
+    "action" : "shutdown now",
+    "text" : "Shutdown ",
+    "keybind" : "d"
+}
+
+{
+    "label" : "reboot",
+    "action" : "reboot",
+    "text" : " Reboot  ",
+    "keybind" : "r"
+}

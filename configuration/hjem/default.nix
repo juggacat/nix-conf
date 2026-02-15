@@ -1,0 +1,5 @@
+{
+    imports = [
+        ./hjem.nix
+    ];
+}
